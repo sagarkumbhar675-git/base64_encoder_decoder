@@ -1,59 +1,45 @@
-# Base64 Encoder & Decoder
+# 🔐 Base64 Encoder & Decoder
 
-A simple Python command-line tool to encode and decode Base64 text.
+A simple, fast, and lightweight **Python CLI tool** to encode and decode Base64 text easily from the terminal.
 
-## Features
+---
 
-- Encode text to Base64
-- Decode Base64 text
-- Save output automatically
-- Error handling
-- Works on Windows, Linux, and Kali Linux
+## 🚀 Features
 
-## Requirements
+- ⚡ Encode plain text to Base64
+- 🔓 Decode Base64 back to readable text
+- 💾 Automatically saves output files
+- 🛡️ Built-in error handling
+- 🌍 Cross-platform support (Windows / Linux / Kali Linux)
 
-Python 3.8+
+---
 
-## Run
+## 🧰 Requirements
+
+- Python 3.8 or higher
+
+---
+
+## 📦 Installation
+
+Clone this repository:
 
 ```bash
-python3 base64_tool.py
-```
+git clone https://github.com/your-username/Base64-Encoder-Decoder.git
+cd Base64-Encoder-Decoder
 
-## Project Structure
+▶️ Run the Tool
+pip install -r requirements.txt
 
-```
-Base64-Encoder-Decoder/
-│
-├── base64_tool.py
-├── output/
-├── README.md
-├── requirements.txt
-├── LICENSE
-```
+🖥️ How It Works
+🔤 Encode Text
+Input:Hello
+Output:SGVsbG8=
 
-## Example
+🔓 Decode Text
+Input:SGVsbG8=
+Output:Hello
 
-Encode:
+👨‍💻 Author
 
-```
-Hello
-```
-
-Output
-
-```
-SGVsbG8=
-```
-
-Decode
-
-```
-SGVsbG8=
-```
-
-Output
-
-```
-Hello
-```
+Made with ❤️ by Sagar Kumbhar
